@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SHA256", "SHA256.csproj", "{CA54AF6A-7E1C-4D76-8317-7EC1A5375F7A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA54AF6A-7E1C-4D76-8317-7EC1A5375F7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA54AF6A-7E1C-4D76-8317-7EC1A5375F7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA54AF6A-7E1C-4D76-8317-7EC1A5375F7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA54AF6A-7E1C-4D76-8317-7EC1A5375F7A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1EAF0980-062D-4B83-BAAB-ED1629E0CABA}
+	EndGlobalSection
+EndGlobal
